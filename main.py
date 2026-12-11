@@ -1,14 +1,16 @@
 """The 3 A.M. Refactor Commit Message, in One Line.
 
-Writes one funny commit message to /output/entry.txt.
+Writes one funny commit message to entry.txt in the output directory.
+v2 hinge: the bug gains 47 alibis (changed angle from the v1 auth joke).
 The output directory comes from MAKEFUN_OUTPUT_DIR, as the grader sets it.
 """
 
 import os
 
 LINE = (
-    "refactor: rebuilt the entire auth system at 3 a.m. because "
-    "the old code looked lonely; the new version trusts everyone equally now."
+    "refactor: at 3 a.m. I split one 900-line function into 47 tiny ones; "
+    "the bug now has 47 alibis, every one passes its unit test, "
+    "and morning me gets the case."
 )
 
 
